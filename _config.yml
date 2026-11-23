@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Chunlin Gong"
-description              : "PhD student at University of Minnesota, researching trustworthy agentic systems and AI safety."
+description              : "Ph.D. student at the University of Minnesota, working on agent intelligence and trustworthy LLM agents."
 url                      : "https://chunlingong.me"
 baseurl                  : ""
 repository               : "RayeRen/acad-homepage.github.io"
@@ -23,10 +23,10 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Chunlin Gong(巩春林)"
+  name             : "Chunlin Gong (巩春林)"
   avatar           : "images/Photo.jpg"
-  bio              : "University of Minnesota"
-  location         : "Minneapolis, United States"
+  bio              : "Ph.D. Student, Computer Science<br>University of Minnesota"
+  location         : "Minneapolis, MN, USA"
   employer         :
   pubmed           : 
   email            : "gong0226@umn.edu"

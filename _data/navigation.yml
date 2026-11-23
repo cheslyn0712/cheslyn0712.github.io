@@ -1,6 +1,6 @@
-# main links - 与 about.md 中的章节对应
+# main links - correspond to sections in _pages/about.md
 main:
-  - title: "About Me"
+  - title: "About"
     url: "/#about-me"
 
   - title: "News"
@@ -9,14 +9,17 @@ main:
   - title: "Publications"
     url: "/#publications"
 
-  - title: "Projects"
-    url: "/projects/"
+  - title: "Ongoing Research"
+    url: "/#ongoing-research"
 
-  - title: "Honors and Awards"
+  - title: "Experience"
+    url: "/#research-experience"
+
+  - title: "Education"
+    url: "/#education"
+
+  - title: "Honors"
     url: "/#honors-and-awards"
 
-  - title: "Educations"
-    url: "/#educations"
-
-  - title: "Research Experience"
-    url: "/#research-experience"
+  - title: "Projects"
+    url: "/projects/"

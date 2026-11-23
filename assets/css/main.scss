@@ -128,3 +128,49 @@ h1:before, .anchor:before {
   border: none;
   display: block;
 }
+
+/* Homepage additions (plain CSS, theme colors only).
+   Icons adapted from Lucide (ISC License). */
+
+/* Vertical rhythm for top-level text; paper boxes keep the theme's own spacing */
+.page__content > p,
+.page__content > ul { line-height: 1.65; }
+.page__content > p { margin: 0 0 .9em; }
+.page__content > ul > li { margin-bottom: .35em; }
+.page__content h1 { margin: 1.7em 0 .9em; padding-bottom: .4em; }
+.page__content h1 + .paper-box { padding-top: .4em; }
+.page__content .notice--info { margin: 1.3em 0 .4em !important; padding: .85em 1.1em; font-size: .95em !important; line-height: 1.6; }
+
+/* Research directions */
+.research-directions { display: flex; margin: 1.1em 0 1.3em; line-height: 1.65; }
+.research-directions .direction { flex: 1 1 0; padding-right: 1.8em; }
+.research-directions .direction + .direction { padding: 0 0 0 1.8em; border-left: 1px solid #e1e4e6; }
+.research-directions .direction p { margin: 0; }
+.research-directions .direction-title { display: flex; align-items: center; gap: .5em; margin-bottom: .45em !important; font-size: 1.07em; font-weight: bold; color: #222; }
+.research-directions .direction-icon { flex: 0 0 auto; width: 1.5em; height: 1.5em; fill: none; stroke: #224b8d; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Under-review line below the paper boxes */
+.page__content .under-review { margin-top: 1.4em; }
+
+/* Research experience rows */
+.cv-entry { display: flex; align-items: flex-start; gap: 1.1em; margin: 0 0 .8em; line-height: 1.65; }
+.cv-entry + .cv-entry { margin-top: 1.5em; }
+.cv-logo { flex: 0 0 52px; width: 52px; height: 40px; object-fit: contain; margin-top: .15em; }
+.cv-body { flex: 1 1 auto; min-width: 0; }
+.cv-row { display: flex; justify-content: space-between; align-items: baseline; gap: 1.5em; }
+.cv-org { font-weight: bold; color: #222; }
+.cv-role { color: #494e52; }
+.cv-date { flex: 0 0 auto; color: #7a8288; font-size: .93em; white-space: nowrap; }
+.cv-body ul { margin: .35em 0 0; padding-left: 1.15em; }
+.cv-degree { margin-top: .5em; padding-left: .8em; border-left: 2px solid #e1e4e6; }
+.cv-degree-name { font-weight: 600; color: #333; }
+.cv-note { color: #7a8288; font-size: .93em; font-style: italic; }
+.cv-body li { margin-bottom: 0; }
+
+@media (max-width: 767px) {
+  .research-directions { display: block; }
+  .research-directions .direction { padding: 0; }
+  .research-directions .direction + .direction { margin-top: 1em; padding: 1em 0 0; border-left: 0; border-top: 1px solid #e1e4e6; }
+  .cv-row { display: block; }
+  .cv-row .cv-date { display: block; }
+}
