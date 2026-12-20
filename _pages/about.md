@@ -51,7 +51,7 @@ My research focuses on **LLM agents**: understanding why they fail, and making t
   <div class="paper-box-text">
     <p><strong>Data-Efficient Log Anomaly Detection Using Frozen LLM Features</strong></p>
 
-    <p><strong>Chunlin Gong</strong></p>
+    <p><strong>Chunlin Gong</strong>, Kun Chen, Dongyeop Kang, Caiwen Ding, Mattia Fazzini</p>
 
     <ul>
       <li>DELAD detects anomalous log events from frozen LLM features. Across BGL, Thunderbird, and HDFS, it reaches an average F1 of 0.968 while using 0.105% labeled data on average.</li>
