@@ -82,6 +82,27 @@
             order: 2;
         }
 
+        &:has(.delad-figure) {
+            flex-wrap: nowrap;
+            .paper-box-text {
+                flex: 1 1 auto;
+                min-width: 0;
+                max-width: none;
+            }
+        }
+
+        .paper-box-image.delad-figure {
+            flex: 0 0 auto;
+            width: min(48%, 470px);
+            max-width: min(48%, 470px);
+            img {
+                width: 100%;
+                height: auto;
+                max-width: none;
+                object-fit: fill;
+            }
+        }
+
     }
 
     @media (max-width: 767px) {
