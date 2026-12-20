@@ -33,6 +33,7 @@ My research focuses on **LLM agents**: understanding why they fail, and making t
 
 # News
 
+- *2026.12*: DELAD was accepted to **ICSE 2027**.
 - *2026.09*: Started my Ph.D. in Computer Science at the University of Minnesota.
 - *2026.08*: CogniDir was accepted to the **EMNLP 2026** Main Conference.
 - *2026.05*: CoT is Not the Chain of Truth was accepted to **ICML 2026**.
@@ -40,6 +41,24 @@ My research focuses on **LLM agents**: understanding why they fail, and making t
 <span class='anchor' id='publications'></span>
 
 # Publications (* Equal Contribution)
+
+<div class="paper-box">
+  <div class="paper-box-image">
+    <div class="badge">ICSE 2027</div>
+    <img src="./images/DELAD.png" alt="DELAD overview: feature selection, feature calculation, and temporal anomaly detection" style="width:100%;height:auto;object-fit:contain;">
+  </div>
+
+  <div class="paper-box-text">
+    <p><strong>Data-Efficient Log Anomaly Detection Using Frozen LLM Features</strong></p>
+
+    <p><strong>Chunlin Gong</strong></p>
+
+    <ul>
+      <li>DELAD detects anomalous log events from frozen LLM features. Across BGL, Thunderbird, and HDFS, it reaches an average F1 of 0.968 while using 0.105% labeled data on average.</li>
+      <li><a href="https://github.com/cheslyn0712/DELAD">Code</a></li>
+    </ul>
+  </div>
+</div>
 
 <div class="paper-box">
   <div class="paper-box-image">
@@ -87,7 +106,6 @@ My research focuses on **LLM agents**: understanding why they fail, and making t
   </div>
 </div>
 
-<p class="under-review"><strong>Under review:</strong> First-author paper on log anomaly detection.</p>
 
 <span class='anchor' id='ongoing-research'></span>
 
@@ -117,7 +135,7 @@ My research focuses on **LLM agents**: understanding why they fail, and making t
     <div class="cv-row"><span class="cv-org">University of Minnesota</span><span class="cv-date">Aug. 2025 – Present</span></div>
     <div class="cv-role">Research Assistant · Minneapolis, MN · Mentor: Prof. Mattia Fazzini</div>
     <ul>
-      <li>Research on log anomaly detection for software systems (first-author paper under review).</li>
+      <li>Research on log anomaly detection for software systems (DELAD, first author, accepted to ICSE 2027).</li>
     </ul>
   </div>
 </div>

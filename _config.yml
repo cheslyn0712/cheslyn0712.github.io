@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Chunlin Gong"
-description              : "Ph.D. student at the University of Minnesota, working on agent intelligence and trustworthy LLM agents."
+description              : "Working on agent intelligence and trustworthy LLM agents."
 url                      : "https://chunlingong.me"
 baseurl                  : ""
 repository               : "RayeRen/acad-homepage.github.io"
