@@ -45,7 +45,7 @@ My research focuses on **LLM agents**: understanding why they fail, and making t
 <div class="paper-box">
   <div class="paper-box-image">
     <div class="badge">ICSE 2027</div>
-    <img src="./images/DELAD.png" alt="DELAD overview: feature selection, feature calculation, and temporal anomaly detection" style="width:100%;height:auto;object-fit:contain;">
+    <img src="./images/DELAD.png" alt="DELAD overview: feature selection, feature calculation, and temporal anomaly detection" style="width:100%;height:200px;max-width:min(100%, 400px);object-fit:contain;background:#fff;">
   </div>
 
   <div class="paper-box-text">
